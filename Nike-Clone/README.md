@@ -150,20 +150,6 @@ NIKE25 (for 25% Off)
 NIKE30 (for 30% Off)
 ```
 
-## Razorpay test payment Cards
-
-[Click here to use the razorpay testing payment methods](https://razorpay.com/docs/payments/payments/test-card-upi-details/)
-
-
-<br />
-
-
-<h2>Demo</h2>
-
-[Click here to see the presentation video of this project](https://www.linkedin.com/posts/m-sehrawat_reactjs-nike-nikecareers-activity-6947552300534042624-me2_?utm_source=linkedin_share&utm_medium=member_desktop_web)
-
-
-<br />
 
 
 ## Getting Started
@@ -176,24 +162,6 @@ This project was built using React, Redux, Chakra UI, HTML, CSS, JavaScript, Res
 - NPM
 - Node JS
 - MongoDB
-
-### Setup
-
-
-The project repository can be found in [GitHub link](https://github.com/m-sehrawat/Nike-Clone) or just clone the project using this command.
-
-
-```
-Using HTTPS
-
-# git clone https://github.com/m-sehrawat/Nike-Clone.git
-```
-
-+ Open terminal on your workspace with
-
-```
-cd /home/workspace/Nike-Clone
-```
 
 
 ## Install
@@ -275,10 +243,10 @@ To run this project, you will need to add the following environment variables to
 
 If you want to contact me, you can reach me through below handles.
 
-[![linkedin](https://img.shields.io/badge/Mohit_Sehrawat-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-sehrawat/)
-[![GitHub](https://img.shields.io/badge/Mohit_Sehrawat-20232A?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/m-sehrawat/)
+[![linkedin](https://www.linkedin.com/in/vishesh1207/)
+[![GitHub]](https://www.github.com/in/visheshb1207/))
 
-© 2022 Mohit Sehrawat
+© 2025 Vishesh Bairwa
 
 
 
