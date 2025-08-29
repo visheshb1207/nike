@@ -50,8 +50,8 @@
 
 <p align="center">
   <br />&#10023;
-  <a href="#Demo">View Demo</a> &#10023;
-  <a href="https://github.com/m-sehrawat/Nike-Clone/issues">Report Bug</a> &#10023;
+
+  <a href="https://github.com/visheshb1207/Nike-Clone/issues">Report Bug</a> &#10023;
   <a href="#Getting-Started">Getting Started</a> &#10023; 
   <a href="#Install">Installing</a> &#10023;
   <a href="#Contact">Author</a> &#10023;
@@ -243,8 +243,8 @@ To run this project, you will need to add the following environment variables to
 
 If you want to contact me, you can reach me through below handles.
 
-[![linkedin](https://www.linkedin.com/in/vishesh1207/)
-[![GitHub]](https://www.github.com/in/visheshb1207/))
+[![linkedin](https://img.shields.io/badge/Vishesh_Bairwa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishesh1207/)
+[![GitHub](https://img.shields.io/badge/Vishesh_Bairwa-20232A?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/visheshb1207/)
 
 © 2025 Vishesh Bairwa
 
