@@ -50,7 +50,6 @@
 
 <p align="center">
   <br />&#10023;
-
   <a href="https://github.com/visheshb1207/Nike-Clone/issues">Report Bug</a> &#10023;
   <a href="#Getting-Started">Getting Started</a> &#10023; 
   <a href="#Install">Installing</a> &#10023;
